@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# database
+*.db
+
+# node
+node_modules/
+build/
+
+# vscode
+.vscode/
+
+# logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
